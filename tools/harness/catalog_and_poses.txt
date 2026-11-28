@@ -1,0 +1,125 @@
+waitready
+wait 3
+ui off
+cam -1 20
+wait 1
+outfit 0 0 0 -1
+cam 0 20
+wait 1.5
+shot top_00
+outfit 1 0 0 -1
+cam 0 20
+wait 1.5
+shot top_01
+outfit 2 0 0 -1
+cam 0 20
+wait 1.5
+shot top_02
+outfit 3 0 0 -1
+cam 0 20
+wait 1.5
+shot top_03
+outfit 4 0 0 -1
+cam 0 20
+wait 1.5
+shot top_04
+outfit 5 0 0 -1
+cam 0 20
+wait 1.5
+shot top_05
+outfit 6 0 0 -1
+cam 0 20
+wait 1.5
+shot top_06
+outfit 7 0 0 -1
+cam 0 20
+wait 1.5
+shot top_07
+outfit 8 0 0 -1
+cam 0 20
+wait 1.5
+shot top_08
+outfit 0 0 0 -1
+cam 1 20
+wait 1.5
+shot bottom_00
+outfit 0 1 0 -1
+cam 1 20
+wait 1.5
+shot bottom_01
+outfit 0 2 0 -1
+cam 1 20
+wait 1.5
+shot bottom_02
+outfit 0 3 0 -1
+cam 1 20
+wait 1.5
+shot bottom_03
+outfit 0 4 0 -1
+cam 1 20
+wait 1.5
+shot bottom_04
+outfit 0 5 0 -1
+cam 1 20
+wait 1.5
+shot bottom_05
+outfit 0 0 0 -1
+cam 2 30
+wait 1.5
+shot shoes_00
+outfit 0 0 1 -1
+cam 2 30
+wait 1.5
+shot shoes_01
+outfit 0 0 2 -1
+cam 2 30
+wait 1.5
+shot shoes_02
+outfit 0 0 3 -1
+cam 2 30
+wait 1.5
+shot shoes_03
+outfit 0 0 4 -1
+cam 2 30
+wait 1.5
+shot shoes_04
+outfit 7 4 3 -1
+cam -1 25
+wait 1.5
+shot full_hoodie_cargo_boots
+cam -1 205
+wait 1
+shot full_hoodie_cargo_boots_back
+close
+wait 2.5
+shot pose_idle_gameplay
+move 0 1
+wait 2
+shot pose_run
+press IA_Walk
+wait 2
+shot pose_walk
+press IA_Walk
+hold IA_Sprint
+wait 2
+shot pose_sprint
+release IA_Sprint
+stopmove
+wait 1
+press IA_Crouch
+wait 1.5
+shot pose_crouch_idle
+move 0 1
+wait 1.5
+shot pose_crouch_walk
+stopmove
+press IA_Crouch
+wait 1
+move 0 1
+wait 1
+press IA_Jump
+wait 0.3
+shot pose_jump
+stopmove
+wait 1
+quit

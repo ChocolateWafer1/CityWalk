@@ -1,0 +1,42 @@
+wait 8
+ui off
+outfit 0 0 0 -1
+cam 3 0
+wait 2
+shot a_face
+outfit 0 0 0 0
+cam 3 15
+wait 2
+shot b_cap_front
+cam 3 150
+wait 1.5
+shot b_cap_back
+outfit 0 0 0 1
+cam 3 -15
+wait 2
+shot c_bucket_front
+cam 3 90
+wait 1.5
+shot c_bucket_side
+cam 3 180
+wait 1.5
+shot c_bucket_back
+outfit 7 4 3 1
+cam -1 20
+wait 2
+shot d_full
+ui on
+cam 3 0
+wait 1.5
+shot e_wardrobe_ui ui
+close
+wait 3
+shot f_game_idle_back
+move 0 1
+wait 2
+shot g_jog
+stopmove
+press IA_Crouch
+wait 1.5
+shot h_crouch
+quit

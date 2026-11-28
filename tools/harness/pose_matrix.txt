@@ -1,0 +1,27 @@
+waitready
+wait 4
+ui off
+cam -1 0
+wait 2
+shot w_wardrobe
+dump
+close
+wait 2.5
+dump
+move 0 1
+wait 2
+shot m_jog
+dump
+hold IA_Sprint
+wait 2
+shot m_sprint
+dump
+press IA_Crouch
+wait 0.5
+shot m_slide
+dump
+release IA_Sprint
+stopmove
+wait 2
+dump
+quit

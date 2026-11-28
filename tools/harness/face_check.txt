@@ -1,0 +1,19 @@
+waitready
+wait 6
+ui off
+outfit 0 0 0 -1
+cam 3 0
+wait 3
+shot f_yaw000
+cam 3 -30
+wait 2
+shot f_yawm30
+cam 3 30
+wait 2
+shot f_yaw030
+ui on
+cam 3 0
+wait 2
+shot f_ui ui
+dump
+quit

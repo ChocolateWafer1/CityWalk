@@ -1,0 +1,30 @@
+waitready
+wait 6
+ui off
+outfit 0 0 0 -1
+cam 3 0
+wait 3
+shot d0_base
+exec r.DepthOfFieldQuality 0
+wait 1
+shot d1_nodof
+exec ShowFlag.Translucency 0
+wait 1
+shot d2_notrans
+exec ShowFlag.Translucency 1
+exec r.Lumen.Reflections.Allow 0
+wait 1
+shot d3_noreflect
+exec r.Lumen.Reflections.Allow 1
+exec viewmode unlit
+wait 1
+shot d4_unlit
+exec viewmode lit
+exec r.HairStrands.Strands 0
+wait 1
+shot d5_nostrands
+exec r.HairStrands.Strands 1
+exec ShowFlag.DynamicShadows 0
+wait 1
+shot d6_noshadows
+quit

@@ -1,0 +1,99 @@
+waitready
+wait 3
+ui off
+outfit 0 0 0 -1
+cam 3 10
+wait 1.5
+shot a_head_nohat
+cam 3 100
+wait 1
+shot a_head_nohat_side
+outfit 0 0 0 0
+cam 3 10
+wait 1.2
+shot b_hat0_yaw010
+outfit 0 0 0 0
+cam 3 60
+wait 1.2
+shot b_hat0_yaw060
+outfit 0 0 0 0
+cam 3 120
+wait 1.2
+shot b_hat0_yaw120
+outfit 0 0 0 0
+cam 3 180
+wait 1.2
+shot b_hat0_yaw180
+outfit 0 0 0 1
+cam 3 10
+wait 1.2
+shot b_hat1_yaw010
+outfit 0 0 0 1
+cam 3 60
+wait 1.2
+shot b_hat1_yaw060
+outfit 0 0 0 1
+cam 3 120
+wait 1.2
+shot b_hat1_yaw120
+outfit 0 0 0 1
+cam 3 180
+wait 1.2
+shot b_hat1_yaw180
+outfit 0 5 1 0
+cam -1 20
+wait 1.2
+shot c_outfit_top00
+outfit 1 5 1 0
+cam -1 20
+wait 1.2
+shot c_outfit_top01
+outfit 2 5 1 0
+cam -1 20
+wait 1.2
+shot c_outfit_top02
+outfit 3 5 1 0
+cam -1 20
+wait 1.2
+shot c_outfit_top03
+outfit 4 5 1 0
+cam -1 20
+wait 1.2
+shot c_outfit_top04
+outfit 5 5 1 0
+cam -1 20
+wait 1.2
+shot c_outfit_top05
+outfit 6 5 1 0
+cam -1 20
+wait 1.2
+shot c_outfit_top06
+outfit 7 5 1 0
+cam -1 20
+wait 1.2
+shot c_outfit_top07
+outfit 8 5 1 0
+cam -1 20
+wait 1.2
+shot c_outfit_top08
+outfit 7 4 3 0
+cam -1 25
+wait 1
+shot d_hoodie_cargo_boots_cap
+ui on
+cam -1 20
+wait 1
+shot e_wardrobe_ui ui
+ui off
+close
+wait 2.5
+move 0 1
+press IA_Walk
+wait 2.5
+shot f_walk_cap
+press IA_Walk
+wait 2
+shot f_run_cap
+stopmove
+wait 1
+quit

@@ -1,0 +1,12 @@
+waitready
+wait 6
+ui off
+exec r.DepthOfFieldQuality 0
+outfit 0 0 0 -1
+cam 3 0
+wait 3
+shot e0_nobodyoverride
+exec viewmode unlit
+wait 1
+shot e1_nobodyoverride_unlit
+quit

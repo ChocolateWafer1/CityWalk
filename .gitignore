@@ -1,0 +1,21 @@
+# Unreal build output and caches
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+*.pdb
+
+# Content is licensed for use inside the game only and is not redistributed here
+Content/
+
+# Release archives are uploaded to GitHub Releases, not committed
+*.zip
+*.7z
+
+# Editor / OS clutter
+.vs/
+.vscode/
+*.sln
+*.suo
+Thumbs.db

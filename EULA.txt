@@ -1,0 +1,19 @@
+CityWalk - End User License Agreement
+
+By installing or playing CityWalk ("the Game") you agree to these terms.
+
+1. License. You may download, install and play the Game for free, for your personal use.
+
+2. Restrictions. You may not sell the Game, and you may not extract, decompile, modify or redistribute its content
+   (models, animations, textures, sounds or other assets) separately from the Game.
+
+3. Third-party content. The Game is built with Unreal(R) Engine and includes content from Epic Games, Inc. and other
+   creators, listed in CREDITS.md. That content remains the property of its owners and is licensed, not sold.
+   Epic Games, Inc. is not a party to this agreement and gives no warranty for the Game.
+
+4. No warranty. The Game is provided "as is", without warranty of any kind. To the fullest extent permitted by law,
+   the author is not liable for any damages arising from your use of the Game.
+
+5. Notices.
+   Unreal(R) Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+   Unreal(R) is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.

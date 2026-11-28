@@ -1,0 +1,29 @@
+# First look: Kellan dressed via the wardrobe, rendered offscreen.
+waitready
+wait 4
+dump
+shot 00_wardrobe_ui ui
+ui off
+cam -1 0
+wait 1
+shot 01_full_front
+cam -1 150
+wait 1
+shot 02_full_back_left
+cam 0 25
+wait 1
+shot 03_top
+cam 1 25
+wait 1
+shot 04_bottom
+cam 2 35
+wait 1
+shot 05_shoes
+cam 3 20
+wait 1
+shot 06_head
+outfit 7 4 3 -1
+cam -1 30
+wait 2
+shot 07_hoodie_cargo_boots
+quit
